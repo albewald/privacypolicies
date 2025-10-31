@@ -1,0 +1,77 @@
+Privacy Policy for freelancerMundi
+Effective Date: 2025-10-31
+
+This Privacy Policy describes how freelancerMundi collects, uses, and shares information when you use our Chrome extension, freelancerMundi (the "Extension").
+
+We handle authentication tokens, basic profile information from Google (such as email and display name), and user‑entered opportunity and workflow data. We only access data when you explicitly interact with the Extension and never for advertising or profiling.
+
+1. Information We Collect
+   We collect information to provide and improve the Extension's functionality. We only collect data necessary to operate core features such as opportunity capture, proposal generation, scheduling, contact extraction, and asset storage.
+
+Information you provide: profile data, saved opportunities, proposal drafts, extracted contact details, scheduling info, and saved assets.
+Information collected automatically: anonymous usage logs, error reports, and performance metrics used to debug and improve the Extension. We do not collect or store your Google credentials or passwords. We do not use analytics for advertising.
+Authentication information: OAuth tokens issued by Google to authenticate your account and enable user‑requested actions like creating calendar events. Tokens are stored locally and securely in the extension environment and are only used to fulfill your requests.
+Data storage locations: Data is stored either locally inside your browser storage or in Firebase databases operated and managed by freelancerMundi. Firebase acts as our secure cloud backend, not a data processor on behalf of Google.
+
+Permissions We Request and Why:
+
+• alarms — Schedules local reminders and background timers for follow‑ups, proposal deadlines, milestones, and invoice nudges. No page content or personal files are accessed by this permission.
+
+• sidePanel — Shows the extension UI in Chrome’s side panel so you can manage pipeline items alongside the page you are viewing. This permission controls UI placement only and does not grant additional data access.
+
+• storage — Saves user settings, pipeline records, rate/fit selections, proposal drafts metadata, and small caches. Uses chrome.storage.local and/or chrome.storage.sync. Data may sync across signed‑in Chrome profiles per your browser settings. We do not use this permission to read unrelated browsing data.
+
+• contextMenus — Adds right‑click actions such as “Save to Pipeline,” “Extract Contacts,” and “Create Deadline.” It is only invoked when you click a menu item and processes the selected text or current page URL at that moment. No continuous collection or background scraping.
+
+• scripting — Injects content scripts into the active page you’re working on to extract structured fields (budget, dates, deliverables) and detect deadlines. Runs only on user action and only on the active page; it does not run on every site by default. We do not use this to capture credentials or keystrokes.
+
+• activeTab — Grants temporary, one‑tab access after you interact with the extension (browser action or context menu) so we can read that page’s DOM to capture opportunity details. It does not grant access to other tabs or your browsing history.
+
+• tabs — Used to get the current tab’s title and URL to attach source context to saved opportunities, to open/activate tabs for composer or calendar flows, and to avoid duplicate captures. We do not read full browsing history or page content with this permission.
+
+• identity — Enables Sign in with Google via chrome.identity for OAuth. We do not collect your Google username or password. Through Google's OAuth flow we receive limited profile information and access tokens scoped to the features you enable (for example, calendar event creation). These tokens are used to authenticate your session with Firebase Authentication and to call Google APIs (such as Calendar) on your behalf. Tokens and any user records stored in Firebase are protected and used solely to provide your requested features. You can disconnect Google access at any time via your Google account settings or the extension UI; revoking access prevents further calls from the extension to your Google services.
+
+• windows — Allows opening, focusing, and sizing extension windows (composer, onboarding, or review dialogs). No content from your windows is read or stored with this permission.
+
+Google OAuth and Scopes:
+We use Google’s OAuth flow via chrome.identity so you can sign in and connect Calendar and other Google services. We do not collect or store your Google login credentials (username or password). The OAuth flow is handled entirely by Google.
+
+Typical scopes we may request (only with your consent):
+• openid, email, profile — authenticate you and show your account name.
+• [https://www.googleapis.com/auth/calendar.events](https://www.googleapis.com/auth/calendar.events) — create and update events/milestones you explicitly trigger from the extension.
+
+How authentication data is handled:
+• Credentials: Your Google credentials never pass through or are stored by freelancerMundi. Authentication is performed by Google.
+• Tokens: We receive OAuth access tokens (scoped and revocable) that allow the extension and our Firebase backend to perform specific actions you authorize. Tokens are stored and used only to fulfill your explicit requests (for example, creating a calendar event you asked for) and to associate your extension data with your account on Firebase.
+• Revocation: You can revoke the extension’s access at any time from your Google Account > Security > Third‑party access, or via the extension’s disconnect option.
+
+All Google access is user‑initiated, and we never sell or share tokens or Google account data with third parties.
+Information you provide: profile data, saved opportunities, proposal drafts, extracted contact details, scheduling info, and saved assets.
+Information collected automatically: anonymous usage logs, error reports, and performance metrics used to debug and improve the Extension. We do not collect or store your Google credentials or passwords. We do not use analytics for advertising.
+
+2. How We Use Your Information
+
+To provide and maintain the Extension: To deliver the features you use (e.g., saving pipeline items, syncing settings across devices when you enable it).
+To improve the Extension: To understand usage patterns, debug errors, and optimize performance.
+To communicate with you: To respond to support inquiries or feedback you provide.
+
+3. How We Share Your Information
+   We do not sell your personal information. We only share data with service providers when necessary to deliver the Extension’s core functionality (pipeline management, proposals, scheduling, and assets). We never share data for advertising, marketing, or unrelated purposes. We may share information with trusted service providers only to the extent necessary to operate the Extension and deliver features you request. These providers are obligated to maintain confidentiality and security of your data.
+   We may also disclose information if required by law or to protect our rights or safety.
+
+4. Data Security
+   We take reasonable measures to protect the information collected through the Extension. All data transmitted to and from our servers or Google APIs is encrypted in transit using HTTPS/TLS, and data stored at rest is protected using industry‑standard security practices. However, no security system is impenetrable, and we cannot guarantee the absolute security of our databases.
+
+5. Data Retention and User Rights
+   We retain data only as long as necessary to provide the service and for legitimate business purposes.
+   You may have rights regarding your data depending on your location (e.g., GDPR or CCPA). You can delete saved opportunities, assets, and calendar links directly in the extension interface. You can disconnect your Google account at any time to revoke access tokens. To exercise additional rights such as data export or account deletion, contact us at the email address below. To exercise your right to access, update, delete, or receive a copy of your information, please contact us at the email address below.
+
+6. Children's Privacy
+   The Extension is not intended for use by anyone under the age of [e.g., 13]. We do not knowingly collect personally identifiable information from children under [e.g., 13].
+
+7. Changes to This Privacy Policy
+   We may update our Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy here and updating the "Effective Date."
+
+8. Contact Us
+   If you have any questions about this Privacy Policy, please contact us at:
+   [albewald77@gmail.com](mailto:albewald77@gmail.com) 
